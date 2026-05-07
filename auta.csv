@@ -1,0 +1,1001 @@
+marka,model,rocznik,przebieg,pojemnosc,paliwo,cena
+Toyota,Corolla,2014,108828,2.8,benzyna,5000.0
+Audi,A4,2018,123376,1.1,benzyna,44500.0
+Toyota,Yaris,2012,144928,1.4,diesel,5000.0
+Volkswagen,Passat,2022,49256,2.9,lpg,64800.0
+Toyota,RAV4,2019,95116,2.5,diesel,46200.0
+Toyota,Corolla,2013,148772,1.3,lpg,5000.0
+Audi,Q5,2024,28328,1.1,diesel,133600.0
+Audi,A4,2023,59112,1.2,lpg,111400.0
+Volkswagen,Tiguan,2019,138103,1.7,lpg,27200.0
+Toyota,Yaris,2017,85788,2.5,diesel,28500.0
+Volkswagen,Golf,2020,73482,2.4,diesel,52500.0
+Ford,Mondeo,2016,129170,2.8,lpg,14200.0
+Audi,Q5,2021,63100,1.6,lpg,88200.0
+Volkswagen,Golf,2019,67487,2.1,benzyna,43200.0
+Volkswagen,Passat,2013,134017,1.6,benzyna,5000.0
+Audi,A4,2022,34128,1.4,lpg,102800.0
+Volkswagen,Golf,2014,184980,1.6,lpg,5000.0
+BMW,X3,2021,85475,2.6,benzyna,102500.0
+BMW,Seria 5,2013,130897,2.3,benzyna,5000.0
+Ford,Fiesta,2018,119672,1.1,benzyna,17500.0
+Toyota,Corolla,2020,64998,2.4,lpg,48600.0
+Ford,Focus,2015,156398,1.4,diesel,5000.0
+BMW,Seria 3,2014,236592,2.7,benzyna,5000.0
+Audi,A4,2016,158230,1.8,lpg,14500.0
+Volkswagen,Golf,2021,96690,1.6,diesel,50400.0
+Volkswagen,Passat,2024,34236,1.3,benzyna,82500.0
+Audi,A4,2012,150710,1.5,lpg,5000.0
+Toyota,Yaris,2015,167640,1.4,lpg,5000.0
+Audi,A4,2011,214635,1.7,benzyna,5000.0
+Toyota,Yaris,2021,62560,2.3,diesel,63300.0
+Ford,Fiesta,2018,128200,1.3,benzyna,16600.0
+Ford,Mondeo,2011,268170,2.3,benzyna,5000.0
+Audi,Q5,2014,187356,2.2,diesel,5000.0
+Volkswagen,Tiguan,2020,108918,2.0,diesel,41100.0
+Toyota,Yaris,2012,183428,1.4,benzyna,5000.0
+Toyota,RAV4,2017,169767,2.5,lpg,17600.0
+Toyota,RAV4,2016,117650,1.7,diesel,8700.0
+Ford,Focus,2018,147992,1.9,lpg,14300.0
+Volkswagen,Passat,2024,33086,2.0,lpg,74300.0
+Audi,A4,2011,185415,2.0,lpg,5000.0
+Ford,Fiesta,2018,89464,2.0,lpg,18600.0
+Toyota,RAV4,2021,60220,1.1,benzyna,52600.0
+Ford,Focus,2016,90620,2.1,benzyna,17500.0
+Ford,Fiesta,2023,40284,1.2,benzyna,51600.0
+Toyota,Corolla,2022,37688,1.2,diesel,65600.0
+Toyota,Yaris,2024,36166,1.7,lpg,72500.0
+Volkswagen,Passat,2020,91674,2.1,diesel,54400.0
+Ford,Focus,2014,164784,1.5,benzyna,5000.0
+Ford,Mondeo,2022,73492,2.5,diesel,61200.0
+Audi,A4,2018,141208,1.7,lpg,37800.0
+BMW,Seria 5,2016,172290,1.5,benzyna,15900.0
+BMW,X3,2024,28398,1.0,lpg,134200.0
+BMW,Seria 5,2018,138600,2.5,lpg,53800.0
+Toyota,RAV4,2017,100485,1.2,benzyna,13700.0
+Volkswagen,Golf,2023,44691,1.6,diesel,72100.0
+Audi,A3,2016,128040,1.9,diesel,19800.0
+Toyota,Corolla,2019,80647,2.0,benzyna,33400.0
+Toyota,Corolla,2011,196485,2.9,diesel,5000.0
+Toyota,Corolla,2021,44330,1.7,benzyna,53400.0
+Volkswagen,Golf,2012,187838,2.9,benzyna,5000.0
+BMW,Seria 5,2022,73332,1.9,lpg,106400.0
+Ford,Focus,2011,250080,2.4,lpg,5000.0
+Toyota,Corolla,2024,38910,2.9,benzyna,79900.0
+Toyota,Yaris,2024,18500,1.7,benzyna,67000.0
+Toyota,RAV4,2019,63847,1.5,diesel,39400.0
+Volkswagen,Passat,2016,194230,1.3,benzyna,5000.0
+Toyota,Corolla,2017,124119,1.0,lpg,12600.0
+Ford,Fiesta,2012,222250,1.1,benzyna,5000.0
+Ford,Mondeo,2021,66635,2.4,diesel,57000.0
+Audi,A3,2021,54170,1.7,diesel,91900.0
+Toyota,RAV4,2018,153040,2.6,diesel,30300.0
+Ford,Fiesta,2019,99386,2.5,lpg,35000.0
+Toyota,Corolla,2014,204384,2.8,benzyna,5000.0
+BMW,Seria 5,2011,147930,2.0,lpg,5000.0
+Volkswagen,Golf,2012,177436,1.1,diesel,5000.0
+Ford,Fiesta,2013,204776,2.3,benzyna,5000.0
+BMW,Seria 3,2016,128240,2.3,benzyna,26500.0
+BMW,Seria 5,2017,92619,1.5,lpg,38100.0
+Toyota,Yaris,2010,216064,1.7,lpg,5000.0
+Audi,A3,2013,188591,1.7,diesel,5000.0
+Audi,A4,2015,98681,1.8,lpg,7400.0
+Ford,Mondeo,2017,165348,2.8,diesel,17400.0
+Ford,Focus,2019,100695,2.2,benzyna,33900.0
+Toyota,Yaris,2011,137280,1.2,lpg,5000.0
+Ford,Mondeo,2018,87976,2.4,benzyna,30100.0
+BMW,X3,2018,100296,1.5,diesel,54900.0
+Audi,A4,2011,120735,1.3,benzyna,5000.0
+BMW,X3,2019,131299,1.6,diesel,64400.0
+Toyota,Yaris,2014,131580,2.4,diesel,5000.0
+Ford,Focus,2022,33200,2.7,lpg,56000.0
+Audi,A4,2015,179839,1.5,lpg,5000.0
+BMW,Seria 3,2019,78302,2.0,lpg,58900.0
+Volkswagen,Tiguan,2017,85509,2.9,diesel,29900.0
+Toyota,RAV4,2014,225492,2.8,lpg,5000.0
+Ford,Mondeo,2012,168742,1.1,diesel,5000.0
+Toyota,Yaris,2017,108360,2.7,diesel,25400.0
+Toyota,RAV4,2019,124229,1.9,benzyna,26500.0
+Audi,A4,2023,36876,1.6,lpg,107700.0
+Audi,A3,2017,115857,2.6,benzyna,44000.0
+Volkswagen,Golf,2013,192166,1.2,benzyna,5000.0
+Ford,Fiesta,2023,28308,1.6,benzyna,54500.0
+Toyota,Yaris,2020,79932,1.7,lpg,35600.0
+Volkswagen,Golf,2023,34809,1.4,benzyna,62900.0
+Volkswagen,Passat,2024,22088,1.1,diesel,73000.0
+Ford,Mondeo,2015,116908,2.5,benzyna,7400.0
+BMW,Seria 5,2014,107376,2.2,diesel,8100.0
+Ford,Mondeo,2017,108054,1.2,diesel,14800.0
+Toyota,Yaris,2014,206352,1.8,benzyna,5000.0
+Volkswagen,Passat,2020,78372,1.8,lpg,37800.0
+BMW,X3,2020,110688,2.6,diesel,82900.0
+Ford,Fiesta,2013,196404,2.2,diesel,5000.0
+Toyota,RAV4,2020,53460,1.9,diesel,47900.0
+Toyota,Corolla,2022,49756,2.8,diesel,67600.0
+Toyota,Yaris,2010,193168,2.0,benzyna,5000.0
+Audi,A4,2020,108690,2.6,lpg,83500.0
+Volkswagen,Tiguan,2017,133074,1.0,diesel,14700.0
+Volkswagen,Golf,2010,140560,1.6,diesel,5000.0
+Toyota,Corolla,2012,267876,1.6,lpg,5000.0
+Audi,A4,2011,298035,2.2,benzyna,5000.0
+Ford,Mondeo,2018,127152,1.6,benzyna,15500.0
+BMW,X3,2014,216792,1.4,lpg,5000.0
+Ford,Focus,2016,157090,1.6,lpg,5000.0
+Toyota,Yaris,2013,192985,1.7,benzyna,5000.0
+Volkswagen,Tiguan,2023,57036,2.5,lpg,75600.0
+Audi,A4,2023,47958,2.1,diesel,128300.0
+Audi,A3,2012,261646,2.5,diesel,5000.0
+BMW,Seria 5,2023,24531,1.2,diesel,113900.0
+Toyota,Yaris,2018,116680,3.0,diesel,32700.0
+Ford,Mondeo,2020,73170,2.7,benzyna,42200.0
+Ford,Fiesta,2021,51925,2.4,benzyna,54500.0
+Audi,Q5,2015,138545,1.9,diesel,7000.0
+Audi,A4,2017,133317,1.5,benzyna,27100.0
+Toyota,RAV4,2018,159160,1.5,benzyna,16700.0
+Volkswagen,Golf,2017,138879,1.8,lpg,13000.0
+Ford,Focus,2012,206766,1.0,benzyna,5000.0
+Audi,A3,2016,88270,2.6,diesel,36700.0
+Volkswagen,Golf,2017,88272,2.9,diesel,33500.0
+Audi,A3,2020,114402,2.5,diesel,73200.0
+Ford,Mondeo,2018,100552,1.3,benzyna,20500.0
+Audi,Q5,2014,99396,2.1,benzyna,5600.0
+Volkswagen,Tiguan,2016,127000,1.5,diesel,8900.0
+Volkswagen,Tiguan,2021,65760,2.1,diesel,60100.0
+BMW,X3,2019,116795,2.6,benzyna,65200.0
+Volkswagen,Tiguan,2024,24104,2.6,diesel,91300.0
+BMW,X3,2015,176275,2.1,benzyna,11800.0
+Audi,A4,2020,55248,2.2,benzyna,89300.0
+Ford,Mondeo,2015,187638,1.1,lpg,5000.0
+Ford,Fiesta,2022,72108,1.0,benzyna,49100.0
+BMW,X3,2012,225918,1.7,benzyna,5000.0
+BMW,X3,2018,144760,1.8,lpg,44200.0
+Toyota,Yaris,2023,50358,1.7,lpg,66700.0
+Volkswagen,Tiguan,2011,161880,2.7,benzyna,5000.0
+Ford,Mondeo,2024,22604,2.6,benzyna,73200.0
+Audi,A3,2015,189178,2.2,lpg,9700.0
+Ford,Mondeo,2022,63180,2.2,benzyna,59200.0
+Audi,A4,2013,135824,2.2,diesel,5000.0
+Audi,A3,2013,129818,1.4,lpg,5000.0
+Ford,Fiesta,2013,108394,1.5,benzyna,5000.0
+Ford,Fiesta,2014,208332,1.7,lpg,5000.0
+Audi,A3,2018,159744,1.1,diesel,38200.0
+Toyota,Corolla,2021,98145,2.1,lpg,54700.0
+Toyota,Yaris,2019,87178,2.7,benzyna,42100.0
+Audi,A3,2020,117618,1.5,lpg,63400.0
+Audi,A4,2024,22596,2.1,lpg,135100.0
+Audi,A3,2014,116760,1.9,lpg,5000.0
+BMW,Seria 5,2015,153307,1.9,diesel,6800.0
+Audi,A3,2015,94809,1.8,lpg,8100.0
+Ford,Mondeo,2021,95825,1.9,lpg,36900.0
+Audi,A4,2016,160980,2.3,lpg,22800.0
+Audi,Q5,2015,162547,2.8,diesel,15900.0
+Toyota,Corolla,2017,169929,1.7,benzyna,9000.0
+BMW,X3,2024,39502,2.2,diesel,151200.0
+Volkswagen,Passat,2015,130878,2.7,lpg,7600.0
+BMW,X3,2010,240496,2.6,diesel,5000.0
+BMW,X3,2012,131278,2.8,benzyna,5000.0
+Volkswagen,Tiguan,2012,219128,2.4,benzyna,5000.0
+Toyota,Yaris,2024,22898,2.1,lpg,85000.0
+Ford,Mondeo,2019,75810,2.7,lpg,38200.0
+Toyota,Yaris,2024,25332,1.9,lpg,67900.0
+Ford,Focus,2014,175320,2.2,lpg,5000.0
+BMW,X3,2017,96579,2.1,diesel,44600.0
+Toyota,Corolla,2016,177530,1.4,benzyna,5000.0
+Ford,Focus,2012,208516,2.0,benzyna,5000.0
+Toyota,Yaris,2022,33636,1.7,lpg,58500.0
+BMW,Seria 5,2024,36494,2.1,benzyna,129300.0
+BMW,Seria 5,2014,205044,1.4,lpg,5000.0
+Toyota,Yaris,2012,200690,2.4,diesel,5000.0
+Audi,A3,2010,202080,2.7,diesel,5000.0
+Ford,Mondeo,2014,222144,2.5,diesel,5000.0
+Audi,A4,2019,81529,1.7,lpg,62700.0
+Toyota,Corolla,2016,94620,2.6,benzyna,19500.0
+Toyota,Yaris,2024,16024,2.7,lpg,77000.0
+Volkswagen,Tiguan,2011,272115,1.6,lpg,5000.0
+Ford,Focus,2023,37131,2.8,lpg,69800.0
+Ford,Focus,2018,116728,1.1,diesel,21000.0
+Toyota,Yaris,2024,23086,2.0,lpg,66100.0
+Volkswagen,Golf,2021,69300,2.3,diesel,59700.0
+Audi,A4,2019,137032,1.2,benzyna,54700.0
+Volkswagen,Passat,2022,36004,2.4,benzyna,65100.0
+Volkswagen,Passat,2020,69510,2.7,lpg,52900.0
+Volkswagen,Golf,2013,252876,2.6,benzyna,5000.0
+Toyota,RAV4,2017,172800,2.8,diesel,20000.0
+Toyota,Corolla,2019,64715,2.4,lpg,42100.0
+Ford,Fiesta,2013,143338,2.4,lpg,5000.0
+BMW,Seria 3,2013,154427,1.1,benzyna,5000.0
+BMW,X3,2011,199635,2.4,benzyna,5000.0
+Toyota,RAV4,2011,210675,1.7,lpg,5000.0
+Toyota,RAV4,2019,82355,1.8,diesel,37600.0
+BMW,Seria 5,2016,99580,2.5,diesel,34400.0
+Volkswagen,Passat,2021,44885,2.6,benzyna,59800.0
+Toyota,Corolla,2024,39214,1.4,lpg,78400.0
+Toyota,Corolla,2016,194750,2.7,lpg,8000.0
+Audi,A4,2024,23876,1.1,lpg,131000.0
+Audi,Q5,2017,171405,1.8,diesel,27200.0
+BMW,Seria 3,2013,201123,1.1,diesel,5000.0
+Toyota,Corolla,2015,131846,1.0,diesel,5000.0
+Toyota,RAV4,2014,147360,2.6,diesel,5000.0
+Toyota,Yaris,2021,95045,2.8,benzyna,51300.0
+Ford,Fiesta,2024,30778,1.3,benzyna,65500.0
+BMW,X3,2017,144936,1.1,diesel,31300.0
+BMW,X3,2023,40938,1.9,lpg,120100.0
+BMW,Seria 5,2016,114780,1.4,lpg,19400.0
+Audi,A4,2019,70063,1.3,diesel,57700.0
+BMW,Seria 5,2017,79965,2.1,benzyna,44500.0
+Audi,Q5,2014,197244,2.2,lpg,5000.0
+Volkswagen,Golf,2024,32350,2.6,lpg,88900.0
+Ford,Mondeo,2019,80269,1.0,lpg,29600.0
+Ford,Mondeo,2022,69540,1.7,benzyna,45100.0
+Audi,Q5,2022,69180,1.6,benzyna,88300.0
+Audi,A3,2013,208286,2.4,lpg,5000.0
+Toyota,RAV4,2016,190870,1.0,diesel,5000.0
+Ford,Focus,2019,125811,1.1,benzyna,24400.0
+Toyota,Corolla,2022,76224,2.7,benzyna,69100.0
+Audi,Q5,2013,106353,1.7,diesel,5000.0
+Ford,Fiesta,2023,45339,2.1,diesel,66900.0
+Volkswagen,Tiguan,2021,53045,2.9,diesel,63000.0
+Toyota,RAV4,2018,126792,2.4,lpg,32400.0
+Toyota,Corolla,2013,181441,1.4,diesel,5000.0
+Volkswagen,Golf,2017,143001,1.4,lpg,11600.0
+Volkswagen,Golf,2010,234096,1.1,lpg,5000.0
+Audi,Q5,2013,158288,1.6,diesel,5000.0
+Volkswagen,Golf,2011,294810,2.0,diesel,5000.0
+Toyota,RAV4,2023,57816,2.1,lpg,77700.0
+BMW,Seria 3,2016,173810,2.8,benzyna,26400.0
+Toyota,Yaris,2021,50315,1.5,lpg,48800.0
+BMW,Seria 3,2020,104562,2.3,diesel,79500.0
+Toyota,RAV4,2019,77462,2.4,diesel,48800.0
+Toyota,RAV4,2023,27810,2.1,lpg,68500.0
+Audi,A3,2021,54830,2.5,diesel,92400.0
+Ford,Mondeo,2010,138848,1.5,benzyna,5000.0
+Volkswagen,Passat,2024,36546,2.9,benzyna,94500.0
+Ford,Mondeo,2011,278250,1.2,lpg,5000.0
+Toyota,Corolla,2013,202475,2.2,diesel,5000.0
+Ford,Focus,2016,180350,2.9,benzyna,8700.0
+Ford,Fiesta,2021,56525,1.2,diesel,40900.0
+Audi,Q5,2020,69090,2.4,benzyna,80000.0
+BMW,Seria 5,2020,111150,1.6,benzyna,68700.0
+Ford,Mondeo,2023,31047,1.3,lpg,61500.0
+Ford,Focus,2018,67944,2.4,benzyna,31000.0
+BMW,Seria 3,2013,232401,1.3,benzyna,5000.0
+Volkswagen,Passat,2017,136512,3.0,diesel,25400.0
+Toyota,RAV4,2020,74400,1.7,lpg,38600.0
+Toyota,RAV4,2015,88165,1.8,diesel,5000.0
+Toyota,RAV4,2012,180712,1.0,diesel,5000.0
+Volkswagen,Passat,2017,132435,1.9,diesel,14900.0
+Toyota,Corolla,2012,255808,1.4,diesel,5000.0
+Ford,Fiesta,2014,142032,1.7,diesel,5000.0
+Ford,Fiesta,2023,30327,1.1,lpg,61400.0
+Audi,A3,2018,116800,2.9,diesel,49900.0
+Volkswagen,Tiguan,2014,97572,2.2,diesel,7400.0
+Audi,A3,2023,57120,1.7,diesel,121600.0
+Ford,Focus,2017,95229,1.4,benzyna,11700.0
+BMW,Seria 3,2020,50430,2.2,lpg,88100.0
+Toyota,RAV4,2014,102696,2.6,diesel,6400.0
+BMW,Seria 3,2023,54546,2.1,benzyna,117600.0
+Toyota,Corolla,2010,263280,1.7,lpg,5000.0
+Volkswagen,Golf,2013,127881,2.6,diesel,5000.0
+BMW,Seria 3,2012,219464,1.1,benzyna,5000.0
+Volkswagen,Golf,2013,237549,2.3,benzyna,5000.0
+Volkswagen,Passat,2016,112980,3.0,lpg,18700.0
+BMW,Seria 5,2011,211980,2.1,benzyna,5000.0
+Ford,Focus,2019,119511,2.7,diesel,35800.0
+BMW,Seria 5,2015,119339,1.1,diesel,10500.0
+Toyota,Corolla,2017,156771,1.6,lpg,9000.0
+BMW,Seria 5,2019,77364,1.1,lpg,62700.0
+Toyota,RAV4,2017,108999,2.9,lpg,23800.0
+Volkswagen,Golf,2020,65130,2.0,lpg,40900.0
+Ford,Fiesta,2019,134757,2.3,lpg,31100.0
+Audi,A3,2021,81390,1.1,diesel,81100.0
+Volkswagen,Tiguan,2020,54426,2.2,benzyna,58600.0
+Ford,Fiesta,2024,17470,1.9,diesel,64100.0
+BMW,X3,2020,99204,1.6,diesel,75500.0
+BMW,Seria 3,2014,199692,2.6,diesel,5000.0
+BMW,Seria 5,2021,71940,2.8,benzyna,106900.0
+Toyota,Corolla,2015,140877,2.4,diesel,10300.0
+Audi,A4,2012,270928,2.6,benzyna,5000.0
+Audi,Q5,2017,159606,2.3,benzyna,39000.0
+Volkswagen,Golf,2013,211822,1.7,benzyna,5000.0
+Ford,Focus,2014,130164,2.3,lpg,5000.0
+Audi,A4,2013,165308,2.3,benzyna,5000.0
+Volkswagen,Tiguan,2011,126915,2.3,diesel,5000.0
+BMW,Seria 3,2015,200343,2.7,benzyna,8900.0
+Ford,Mondeo,2021,82215,1.4,lpg,40300.0
+Ford,Focus,2022,78008,2.1,benzyna,60000.0
+Audi,A4,2011,228165,1.3,lpg,5000.0
+Toyota,Corolla,2021,84935,1.5,benzyna,46500.0
+Audi,A3,2017,85059,1.8,diesel,38700.0
+Volkswagen,Golf,2011,177300,2.9,lpg,5000.0
+BMW,Seria 5,2023,57267,2.9,diesel,119400.0
+BMW,X3,2020,65184,3.0,benzyna,92400.0
+BMW,Seria 3,2015,192819,2.0,lpg,5000.0
+Volkswagen,Tiguan,2020,92526,2.0,lpg,37400.0
+Toyota,Yaris,2018,137120,2.7,benzyna,29800.0
+Audi,A4,2021,79150,1.7,benzyna,76500.0
+Volkswagen,Golf,2023,45633,1.8,benzyna,64400.0
+BMW,Seria 3,2010,154336,2.2,diesel,5000.0
+Volkswagen,Tiguan,2017,136557,1.8,lpg,12700.0
+Ford,Mondeo,2012,230650,1.1,diesel,5000.0
+Toyota,Corolla,2015,88836,2.0,benzyna,5000.0
+BMW,Seria 3,2012,184296,2.4,lpg,5000.0
+Audi,A4,2021,65130,1.7,diesel,82800.0
+Toyota,RAV4,2012,113148,2.4,lpg,5000.0
+Toyota,Corolla,2021,78295,2.7,lpg,57600.0
+Toyota,Corolla,2014,136560,2.0,lpg,5000.0
+Volkswagen,Golf,2014,105948,1.6,diesel,5000.0
+Toyota,RAV4,2022,33440,2.6,benzyna,61400.0
+Volkswagen,Tiguan,2012,268212,2.5,benzyna,5000.0
+Toyota,RAV4,2011,211500,2.9,benzyna,5000.0
+Audi,A3,2018,77856,2.9,benzyna,58300.0
+Toyota,Yaris,2011,129435,1.7,lpg,5000.0
+BMW,Seria 5,2011,217020,1.1,benzyna,5000.0
+Audi,A3,2014,110376,2.6,benzyna,5000.0
+Toyota,Corolla,2014,194424,2.3,lpg,5000.0
+Audi,A3,2018,138320,1.3,benzyna,43900.0
+Audi,A4,2015,200398,1.1,lpg,5000.0
+Audi,A4,2023,54297,2.6,diesel,117600.0
+Audi,A3,2018,93248,2.5,diesel,63100.0
+Volkswagen,Passat,2023,40977,2.8,benzyna,73900.0
+Toyota,Corolla,2011,238470,1.2,lpg,5000.0
+Toyota,Yaris,2021,76770,1.6,diesel,47700.0
+Toyota,Corolla,2017,159651,2.8,lpg,20300.0
+BMW,X3,2024,24108,2.9,diesel,154200.0
+Toyota,Corolla,2014,205668,1.4,lpg,5000.0
+BMW,Seria 3,2019,137193,1.4,lpg,59000.0
+Audi,Q5,2011,222990,1.8,benzyna,5000.0
+Audi,Q5,2022,41300,2.7,lpg,105900.0
+Audi,Q5,2011,179805,1.8,benzyna,5000.0
+Audi,A4,2019,94493,2.7,lpg,64600.0
+Volkswagen,Golf,2015,147290,2.4,benzyna,7200.0
+Ford,Focus,2013,233272,1.1,benzyna,5000.0
+Ford,Fiesta,2020,74634,1.2,benzyna,32200.0
+Audi,A4,2011,251445,2.7,diesel,5000.0
+Toyota,Corolla,2020,118122,1.9,lpg,36100.0
+Toyota,RAV4,2024,34044,2.4,benzyna,79200.0
+Volkswagen,Tiguan,2018,125304,2.3,diesel,33900.0
+Toyota,RAV4,2010,134464,2.6,benzyna,5000.0
+Audi,A4,2019,118447,2.8,lpg,64300.0
+Audi,Q5,2022,32092,2.4,benzyna,116900.0
+BMW,Seria 5,2011,153240,1.1,lpg,5000.0
+Volkswagen,Golf,2017,122715,1.4,diesel,16900.0
+Ford,Mondeo,2010,129168,2.1,diesel,5000.0
+Audi,Q5,2010,183984,2.5,lpg,5000.0
+Ford,Focus,2018,155896,3.0,benzyna,22400.0
+Ford,Mondeo,2024,18738,1.6,benzyna,70600.0
+Audi,A3,2014,137436,2.0,diesel,5000.0
+Toyota,Corolla,2012,278740,2.4,lpg,5000.0
+Ford,Fiesta,2017,107154,1.7,diesel,13700.0
+BMW,X3,2022,66952,1.8,lpg,96000.0
+Audi,A3,2015,127105,2.6,diesel,16600.0
+Toyota,RAV4,2016,127220,2.8,diesel,17100.0
+Toyota,Corolla,2024,27788,2.2,benzyna,77800.0
+Toyota,Yaris,2017,86571,1.4,benzyna,17900.0
+Ford,Fiesta,2013,137488,1.7,lpg,5000.0
+Volkswagen,Tiguan,2013,138099,2.5,lpg,5000.0
+Volkswagen,Tiguan,2023,24720,2.8,diesel,79000.0
+Audi,Q5,2019,91070,2.3,lpg,67800.0
+Audi,Q5,2022,51584,2.0,diesel,107600.0
+Ford,Fiesta,2023,40662,2.8,lpg,69700.0
+Volkswagen,Golf,2011,154785,1.2,benzyna,5000.0
+Audi,A3,2016,162710,1.2,lpg,13100.0
+Ford,Focus,2012,141680,2.1,lpg,5000.0
+Toyota,Yaris,2013,166387,2.8,diesel,5000.0
+Audi,A4,2011,287850,2.7,lpg,5000.0
+Ford,Focus,2021,61405,2.0,benzyna,39700.0
+Volkswagen,Tiguan,2012,261828,2.4,lpg,5000.0
+BMW,Seria 5,2022,70724,2.9,benzyna,112200.0
+Ford,Mondeo,2017,92178,2.2,lpg,24100.0
+Audi,Q5,2011,206115,2.7,benzyna,5000.0
+Volkswagen,Passat,2012,218484,2.8,diesel,5000.0
+Toyota,Corolla,2016,134400,2.7,diesel,16500.0
+Volkswagen,Golf,2011,179715,2.6,diesel,5000.0
+Volkswagen,Tiguan,2024,25350,2.1,diesel,85700.0
+BMW,X3,2023,41310,1.3,lpg,109400.0
+Ford,Fiesta,2015,180257,1.5,diesel,5000.0
+Volkswagen,Tiguan,2012,224924,2.0,diesel,5000.0
+Audi,A4,2017,118908,2.7,diesel,46800.0
+Audi,A3,2018,68584,3.0,diesel,60300.0
+Ford,Mondeo,2021,94060,2.6,diesel,50600.0
+BMW,Seria 3,2011,289125,1.5,lpg,5000.0
+Audi,A4,2015,175241,1.2,lpg,5000.0
+Volkswagen,Tiguan,2018,149568,2.8,diesel,34800.0
+Audi,A3,2010,255440,3.0,lpg,5000.0
+BMW,Seria 3,2021,94730,1.4,lpg,93900.0
+Audi,A3,2011,252780,2.0,benzyna,5000.0
+BMW,Seria 3,2021,99625,3.0,diesel,98500.0
+Toyota,Yaris,2011,168675,1.5,lpg,5000.0
+Audi,A3,2017,123912,2.4,benzyna,40900.0
+Audi,A3,2011,287835,2.4,diesel,5000.0
+Ford,Mondeo,2016,105280,1.5,benzyna,5800.0
+Toyota,RAV4,2011,217875,2.5,benzyna,5000.0
+BMW,Seria 3,2011,177690,1.1,benzyna,5000.0
+Ford,Mondeo,2021,49140,1.5,diesel,43700.0
+Audi,A3,2015,123178,2.1,diesel,17000.0
+Audi,Q5,2022,37104,1.9,diesel,105200.0
+Toyota,RAV4,2019,122045,2.2,benzyna,38100.0
+Audi,Q5,2014,149664,2.7,diesel,5000.0
+Toyota,Corolla,2022,36296,1.2,lpg,51900.0
+Volkswagen,Passat,2019,80829,2.0,diesel,34400.0
+BMW,X3,2024,18804,2.5,diesel,156400.0
+Toyota,RAV4,2020,78864,2.5,diesel,54900.0
+Ford,Fiesta,2017,90126,2.7,diesel,24400.0
+BMW,X3,2020,81576,1.1,benzyna,72000.0
+Ford,Fiesta,2024,35488,1.8,benzyna,59000.0
+Toyota,RAV4,2013,150995,1.9,benzyna,5000.0
+BMW,X3,2010,279536,1.8,lpg,5000.0
+BMW,X3,2019,84973,2.3,benzyna,69700.0
+Toyota,RAV4,2014,110772,1.0,lpg,5000.0
+Ford,Fiesta,2020,92994,2.7,benzyna,39900.0
+Audi,A3,2024,20906,1.4,diesel,117200.0
+Audi,Q5,2010,136160,2.9,lpg,5000.0
+Volkswagen,Tiguan,2023,42951,2.9,lpg,75700.0
+Audi,A4,2018,125224,2.0,benzyna,44400.0
+Audi,Q5,2016,142060,2.0,benzyna,16400.0
+Audi,Q5,2022,68296,2.0,benzyna,91300.0
+Ford,Fiesta,2011,257115,2.1,benzyna,5000.0
+Ford,Mondeo,2019,75887,2.6,diesel,39300.0
+BMW,Seria 5,2017,74970,2.6,diesel,51700.0
+BMW,Seria 3,2011,259275,1.3,diesel,5000.0
+BMW,Seria 5,2012,183176,2.8,benzyna,5000.0
+Audi,A4,2011,256260,1.5,benzyna,5000.0
+Ford,Fiesta,2024,25032,2.7,benzyna,80300.0
+Volkswagen,Passat,2016,144320,2.7,lpg,13300.0
+Audi,Q5,2022,39964,2.9,lpg,108600.0
+Toyota,Corolla,2012,129248,1.1,benzyna,5000.0
+Toyota,Corolla,2018,134248,2.7,benzyna,28600.0
+Toyota,Corolla,2023,41112,1.4,lpg,58600.0
+Ford,Fiesta,2021,91085,1.5,benzyna,39500.0
+Volkswagen,Tiguan,2014,227448,2.6,lpg,5000.0
+BMW,Seria 3,2012,159222,2.9,diesel,5000.0
+Ford,Fiesta,2012,245084,2.3,diesel,5000.0
+Audi,A4,2021,48225,1.3,diesel,96600.0
+Audi,Q5,2023,38094,1.1,diesel,117000.0
+BMW,X3,2011,298065,1.6,diesel,5000.0
+Ford,Mondeo,2021,52715,1.7,diesel,46400.0
+Toyota,Yaris,2011,168375,2.7,benzyna,5000.0
+Audi,A3,2013,208026,2.8,diesel,5000.0
+Volkswagen,Tiguan,2017,131040,2.3,benzyna,21200.0
+Volkswagen,Passat,2014,207984,2.7,lpg,5000.0
+Volkswagen,Passat,2013,158249,2.2,benzyna,5000.0
+Toyota,Corolla,2016,189790,1.8,benzyna,5000.0
+Toyota,RAV4,2024,23276,2.7,diesel,90200.0
+Audi,A4,2011,182010,1.9,diesel,5000.0
+Volkswagen,Golf,2016,149180,2.3,benzyna,14900.0
+Toyota,Yaris,2021,85040,1.2,benzyna,43900.0
+BMW,Seria 5,2018,117664,1.4,diesel,48200.0
+Toyota,Corolla,2020,92502,2.6,benzyna,48800.0
+Volkswagen,Golf,2020,112176,1.6,benzyna,36300.0
+Volkswagen,Passat,2011,193050,2.6,diesel,5000.0
+Volkswagen,Passat,2024,30990,2.7,diesel,92100.0
+Audi,A4,2024,32858,1.6,benzyna,114500.0
+BMW,Seria 5,2023,51327,1.8,lpg,116900.0
+Volkswagen,Tiguan,2014,107856,2.8,benzyna,5000.0
+Toyota,Corolla,2022,32856,2.9,lpg,68900.0
+Toyota,RAV4,2013,216138,2.4,lpg,5000.0
+BMW,Seria 3,2013,132886,2.0,lpg,5000.0
+Audi,A4,2019,106645,2.8,benzyna,69700.0
+Ford,Fiesta,2020,100800,1.7,lpg,28600.0
+Audi,A4,2023,45864,1.9,benzyna,112100.0
+Audi,Q5,2024,22748,2.1,benzyna,131800.0
+Audi,A4,2018,70416,1.3,benzyna,42500.0
+Audi,A4,2012,238294,2.9,benzyna,5000.0
+Volkswagen,Golf,2011,195555,2.7,lpg,5000.0
+Ford,Focus,2014,204120,2.5,benzyna,5000.0
+Audi,A4,2017,137349,1.8,benzyna,26700.0
+Audi,A3,2015,159016,2.3,benzyna,11700.0
+BMW,X3,2011,203205,2.8,benzyna,5000.0
+Ford,Fiesta,2010,312032,1.5,diesel,5000.0
+Ford,Mondeo,2024,22818,2.5,benzyna,79200.0
+Audi,A4,2011,262770,1.5,benzyna,5000.0
+Volkswagen,Tiguan,2011,237300,1.6,benzyna,5000.0
+BMW,Seria 5,2020,117654,1.4,diesel,70700.0
+Audi,Q5,2020,88302,1.2,benzyna,62500.0
+Toyota,RAV4,2018,68416,1.7,lpg,25400.0
+BMW,X3,2010,314704,2.2,benzyna,5000.0
+Volkswagen,Tiguan,2013,244920,1.4,diesel,5000.0
+Volkswagen,Tiguan,2014,147888,2.0,benzyna,5000.0
+Audi,Q5,2010,232272,1.5,benzyna,5000.0
+BMW,X3,2012,272496,1.2,diesel,5000.0
+Toyota,Corolla,2017,128871,1.3,lpg,12800.0
+Audi,A4,2010,295888,2.6,lpg,5000.0
+Ford,Mondeo,2019,97083,1.8,benzyna,23800.0
+BMW,Seria 5,2021,58950,2.8,lpg,101100.0
+Toyota,Yaris,2013,223574,1.8,lpg,5000.0
+Audi,Q5,2018,132640,2.6,diesel,57300.0
+Ford,Mondeo,2020,82764,3.0,diesel,49200.0
+Volkswagen,Golf,2013,218387,1.6,benzyna,5000.0
+Volkswagen,Passat,2014,99924,2.4,benzyna,5000.0
+Toyota,Yaris,2017,135045,2.0,diesel,15800.0
+Volkswagen,Tiguan,2010,183296,1.1,lpg,5000.0
+BMW,Seria 3,2020,98388,2.2,benzyna,77700.0
+Ford,Focus,2010,254544,1.8,diesel,5000.0
+BMW,Seria 3,2020,51420,1.7,diesel,74300.0
+Volkswagen,Golf,2019,61348,2.6,diesel,46800.0
+Audi,A3,2011,203970,2.4,lpg,5000.0
+Volkswagen,Golf,2022,58308,2.7,lpg,68800.0
+Volkswagen,Passat,2020,94146,1.8,diesel,47000.0
+BMW,Seria 3,2015,161612,2.7,benzyna,13000.0
+Volkswagen,Tiguan,2023,43329,2.2,diesel,87100.0
+BMW,Seria 3,2010,314304,1.6,diesel,5000.0
+Ford,Focus,2015,122419,1.2,diesel,5000.0
+Ford,Mondeo,2011,126510,2.7,lpg,5000.0
+Audi,A3,2019,79618,1.1,lpg,63400.0
+Toyota,Corolla,2011,225555,2.4,diesel,5000.0
+Toyota,Yaris,2021,62165,2.2,benzyna,57200.0
+Volkswagen,Passat,2018,147296,1.3,benzyna,18300.0
+Toyota,RAV4,2015,134409,1.9,lpg,5000.0
+BMW,Seria 3,2010,192096,2.0,lpg,5000.0
+Ford,Focus,2019,75383,2.6,lpg,39600.0
+Volkswagen,Passat,2012,274904,2.8,benzyna,5000.0
+Audi,A4,2010,262512,2.6,lpg,5000.0
+Audi,A3,2021,46925,2.5,lpg,91800.0
+BMW,Seria 5,2011,223620,2.4,diesel,5000.0
+BMW,X3,2011,288825,1.8,lpg,5000.0
+Audi,A3,2023,42756,1.7,lpg,120100.0
+Toyota,RAV4,2012,184240,2.3,diesel,5000.0
+Ford,Focus,2020,51090,1.3,diesel,37400.0
+Toyota,Yaris,2018,154280,2.0,diesel,21800.0
+Audi,Q5,2018,126712,2.9,lpg,48300.0
+Ford,Focus,2018,143152,2.2,diesel,26800.0
+BMW,X3,2023,24336,1.4,benzyna,130500.0
+Volkswagen,Tiguan,2021,96395,2.2,diesel,64300.0
+Toyota,RAV4,2021,87260,1.3,lpg,47600.0
+Ford,Fiesta,2015,88913,2.2,diesel,12800.0
+Ford,Focus,2019,67228,2.7,benzyna,37000.0
+Audi,Q5,2010,164720,2.8,diesel,5000.0
+Ford,Fiesta,2021,70280,2.2,benzyna,55500.0
+BMW,Seria 5,2010,220736,1.3,diesel,5000.0
+Volkswagen,Passat,2019,94164,1.3,diesel,35700.0
+BMW,Seria 5,2020,104892,2.8,diesel,88100.0
+Audi,Q5,2021,54175,1.8,benzyna,80600.0
+BMW,X3,2019,108556,2.5,diesel,66700.0
+Volkswagen,Tiguan,2021,48350,1.6,lpg,51000.0
+Volkswagen,Passat,2018,91152,2.6,benzyna,34100.0
+Volkswagen,Passat,2014,199716,2.5,benzyna,5000.0
+Volkswagen,Golf,2010,287776,1.9,benzyna,5000.0
+BMW,Seria 5,2019,131355,2.4,benzyna,65400.0
+Volkswagen,Golf,2023,48987,1.8,diesel,67400.0
+Toyota,Corolla,2016,164230,2.6,benzyna,11100.0
+Audi,Q5,2014,220248,1.8,benzyna,5000.0
+Audi,Q5,2019,66437,2.8,lpg,67300.0
+Volkswagen,Golf,2019,121926,1.8,diesel,31500.0
+Volkswagen,Tiguan,2015,128128,2.4,benzyna,8100.0
+Toyota,RAV4,2017,83457,2.0,diesel,18200.0
+Audi,A3,2010,194272,2.2,lpg,5000.0
+Toyota,Yaris,2023,44670,2.1,benzyna,74800.0
+Toyota,Corolla,2015,92015,2.5,lpg,11700.0
+Volkswagen,Passat,2022,78740,2.2,lpg,66100.0
+Volkswagen,Golf,2014,110040,2.7,lpg,5000.0
+Volkswagen,Golf,2013,173030,2.2,diesel,5000.0
+BMW,Seria 5,2013,196404,2.0,lpg,5000.0
+Audi,A3,2016,86340,1.4,benzyna,19600.0
+Ford,Fiesta,2023,26115,2.7,diesel,66700.0
+Ford,Focus,2014,179796,1.4,lpg,5000.0
+Toyota,Yaris,2011,171450,2.0,diesel,5000.0
+BMW,X3,2011,161190,2.2,diesel,5000.0
+Toyota,RAV4,2010,290864,1.3,benzyna,5000.0
+Volkswagen,Tiguan,2012,194698,2.3,diesel,5000.0
+Ford,Fiesta,2017,129150,2.6,benzyna,20700.0
+Toyota,Yaris,2017,100368,2.7,lpg,25500.0
+Toyota,RAV4,2010,194128,2.3,diesel,5000.0
+Ford,Focus,2013,222729,1.8,lpg,5000.0
+Ford,Fiesta,2011,232905,2.9,lpg,5000.0
+Volkswagen,Passat,2021,89625,2.3,diesel,60600.0
+BMW,Seria 5,2014,160152,2.0,benzyna,5000.0
+Audi,A3,2023,45219,2.0,diesel,112700.0
+Ford,Fiesta,2021,71075,1.8,diesel,43500.0
+Ford,Fiesta,2014,125868,1.3,diesel,5000.0
+Volkswagen,Passat,2011,291480,2.9,lpg,5000.0
+Toyota,RAV4,2010,156144,1.5,diesel,5000.0
+Audi,A4,2024,29152,2.8,lpg,135000.0
+Volkswagen,Golf,2023,30348,2.8,lpg,81200.0
+Ford,Fiesta,2019,99148,1.7,benzyna,23100.0
+Volkswagen,Tiguan,2023,47331,2.0,benzyna,72300.0
+BMW,Seria 5,2023,33120,1.7,benzyna,113200.0
+BMW,Seria 5,2018,148888,2.2,diesel,54000.0
+Volkswagen,Tiguan,2015,165000,1.8,benzyna,5000.0
+Ford,Focus,2021,94215,2.4,diesel,48000.0
+Ford,Mondeo,2018,99120,2.1,diesel,34400.0
+Volkswagen,Tiguan,2020,93882,2.5,lpg,52300.0
+Volkswagen,Tiguan,2020,67818,2.1,benzyna,50800.0
+Toyota,RAV4,2010,192720,2.2,lpg,5000.0
+Volkswagen,Passat,2021,60555,2.0,benzyna,56000.0
+BMW,Seria 3,2012,130382,1.3,diesel,5000.0
+BMW,Seria 5,2020,51636,1.8,lpg,76100.0
+Audi,A4,2015,186857,2.1,diesel,11400.0
+Volkswagen,Golf,2011,187485,2.2,benzyna,5000.0
+Audi,A4,2019,84238,2.3,lpg,67100.0
+BMW,X3,2010,183840,1.4,lpg,5000.0
+Toyota,Yaris,2018,80360,2.8,diesel,39500.0
+Toyota,Corolla,2016,112890,1.2,benzyna,7200.0
+Audi,A4,2024,24924,1.6,benzyna,125000.0
+Volkswagen,Tiguan,2015,182787,1.8,lpg,5000.0
+Ford,Focus,2023,38487,2.0,lpg,55500.0
+Volkswagen,Golf,2018,111784,1.3,benzyna,24900.0
+Toyota,Yaris,2014,181572,3.0,diesel,5000.0
+Audi,A4,2013,208078,2.3,lpg,5000.0
+Ford,Focus,2012,272860,2.4,diesel,5000.0
+Toyota,Yaris,2018,104640,1.9,diesel,24300.0
+Volkswagen,Passat,2023,58791,2.0,benzyna,72100.0
+Audi,A3,2020,110772,2.7,benzyna,79100.0
+Toyota,Corolla,2012,226450,3.0,benzyna,5000.0
+Volkswagen,Golf,2019,72569,2.3,benzyna,43300.0
+Toyota,Yaris,2018,107824,2.0,diesel,26300.0
+Volkswagen,Golf,2023,50712,2.8,lpg,74200.0
+BMW,Seria 3,2015,106931,1.2,benzyna,7700.0
+Volkswagen,Tiguan,2010,149792,2.4,lpg,5000.0
+Volkswagen,Passat,2012,224448,2.3,benzyna,5000.0
+BMW,Seria 3,2020,79056,2.7,lpg,90900.0
+Volkswagen,Golf,2023,53745,2.8,diesel,82900.0
+Ford,Mondeo,2024,36668,2.6,benzyna,73600.0
+BMW,X3,2011,160080,2.0,benzyna,5000.0
+Volkswagen,Golf,2012,206556,2.6,benzyna,5000.0
+Toyota,RAV4,2024,26944,1.6,diesel,71900.0
+Volkswagen,Passat,2018,128568,1.1,diesel,22200.0
+Toyota,Corolla,2015,188969,2.8,lpg,5000.0
+Ford,Mondeo,2021,95400,1.5,diesel,45500.0
+Ford,Fiesta,2024,19878,2.6,diesel,78900.0
+Toyota,RAV4,2024,17800,2.0,lpg,66700.0
+BMW,Seria 5,2014,117468,1.1,diesel,5000.0
+BMW,X3,2020,116718,2.8,lpg,87800.0
+Audi,A4,2019,63007,1.2,lpg,55000.0
+BMW,Seria 3,2011,264435,1.7,benzyna,5000.0
+BMW,X3,2010,205760,2.3,diesel,5000.0
+Toyota,RAV4,2010,227312,1.2,benzyna,5000.0
+Volkswagen,Tiguan,2011,212610,2.5,lpg,5000.0
+Audi,Q5,2010,271952,1.7,diesel,5000.0
+Audi,Q5,2012,230048,1.5,lpg,5000.0
+Toyota,Corolla,2018,99624,1.5,diesel,26300.0
+Audi,Q5,2023,55848,2.9,benzyna,117000.0
+Audi,A4,2012,234262,1.3,lpg,5000.0
+BMW,Seria 3,2016,132690,2.3,lpg,30800.0
+Volkswagen,Golf,2022,75992,1.5,diesel,60800.0
+Volkswagen,Golf,2021,73000,1.4,diesel,55200.0
+Audi,A4,2018,111144,1.5,lpg,43900.0
+BMW,Seria 3,2020,59718,2.6,benzyna,84000.0
+Audi,Q5,2010,207520,2.3,benzyna,5000.0
+BMW,X3,2022,58084,2.2,diesel,116900.0
+BMW,Seria 3,2022,61064,1.1,lpg,110500.0
+Audi,A3,2017,108621,2.1,diesel,48200.0
+Volkswagen,Golf,2021,53465,2.8,benzyna,62900.0
+Toyota,RAV4,2018,137008,1.6,benzyna,20200.0
+Audi,A3,2023,35829,2.3,benzyna,112400.0
+Ford,Focus,2015,109439,2.7,lpg,8700.0
+Toyota,Yaris,2010,236240,1.9,lpg,5000.0
+Ford,Mondeo,2017,118116,2.3,benzyna,19700.0
+Audi,A3,2011,143205,2.1,benzyna,5000.0
+Volkswagen,Golf,2021,92475,1.6,diesel,51000.0
+Toyota,RAV4,2024,29738,3.0,lpg,74400.0
+BMW,Seria 3,2024,22456,2.2,benzyna,152500.0
+Audi,A4,2017,159741,1.4,diesel,31600.0
+Volkswagen,Tiguan,2023,49725,2.3,benzyna,76000.0
+BMW,Seria 5,2022,34448,2.3,diesel,130000.0
+Toyota,Yaris,2020,63804,2.1,benzyna,49500.0
+Audi,Q5,2024,20306,2.6,lpg,138500.0
+BMW,X3,2010,188576,1.6,diesel,5000.0
+Audi,Q5,2014,129852,2.3,benzyna,5000.0
+Audi,A3,2019,76923,2.2,diesel,76200.0
+Toyota,RAV4,2019,124439,1.5,diesel,31900.0
+Audi,A4,2011,131325,2.4,benzyna,5000.0
+BMW,Seria 3,2016,173990,1.7,lpg,14400.0
+Volkswagen,Passat,2014,127644,2.5,diesel,5000.0
+Audi,A4,2024,29102,2.4,benzyna,140300.0
+Toyota,Corolla,2018,96672,2.2,diesel,32400.0
+Ford,Fiesta,2024,22374,2.8,lpg,67600.0
+Volkswagen,Passat,2016,176860,1.9,lpg,5000.0
+BMW,X3,2017,118935,1.9,lpg,30900.0
+Toyota,Corolla,2014,97932,2.8,diesel,7000.0
+Toyota,Yaris,2013,181116,2.2,lpg,5000.0
+Audi,Q5,2021,77600,2.9,lpg,101000.0
+Toyota,Yaris,2017,178668,2.9,benzyna,18500.0
+Volkswagen,Passat,2019,124656,2.0,benzyna,29500.0
+Ford,Fiesta,2015,149204,2.1,lpg,5000.0
+Ford,Fiesta,2023,25476,1.1,lpg,55200.0
+Ford,Focus,2017,129069,2.3,benzyna,21400.0
+Volkswagen,Golf,2012,119084,1.1,lpg,5000.0
+Ford,Fiesta,2012,203980,2.5,diesel,5000.0
+Audi,A3,2015,197725,2.5,diesel,11500.0
+Ford,Fiesta,2011,140415,1.5,benzyna,5000.0
+Toyota,Yaris,2019,102970,1.7,lpg,28000.0
+Volkswagen,Golf,2011,143715,1.7,benzyna,5000.0
+Audi,A4,2023,55626,2.3,benzyna,111500.0
+Audi,A3,2015,125488,2.3,diesel,19000.0
+Audi,A4,2016,197200,2.2,diesel,21400.0
+BMW,Seria 3,2015,216084,2.4,diesel,10000.0
+Toyota,Corolla,2013,180037,2.2,lpg,5000.0
+Ford,Mondeo,2014,123084,3.0,lpg,5000.0
+Ford,Mondeo,2017,96786,1.3,benzyna,12800.0
+Toyota,RAV4,2013,193258,2.9,benzyna,5000.0
+Volkswagen,Passat,2011,272295,1.4,benzyna,5000.0
+Audi,Q5,2014,111336,2.0,lpg,5000.0
+Ford,Focus,2014,220464,2.5,diesel,5000.0
+Ford,Fiesta,2010,276112,1.9,diesel,5000.0
+BMW,X3,2019,57617,2.2,diesel,70400.0
+Volkswagen,Tiguan,2021,93260,2.3,diesel,65300.0
+Volkswagen,Tiguan,2015,126203,2.8,diesel,11500.0
+Toyota,RAV4,2011,185100,1.9,lpg,5000.0
+Volkswagen,Tiguan,2022,39416,1.4,lpg,64300.0
+Audi,A4,2012,206248,2.7,benzyna,5000.0
+BMW,Seria 5,2021,62090,2.4,benzyna,106200.0
+Toyota,Corolla,2015,124751,1.4,diesel,5000.0
+Volkswagen,Golf,2015,126775,1.3,diesel,5000.0
+Toyota,Corolla,2013,147251,2.2,lpg,5000.0
+BMW,X3,2014,114588,2.8,lpg,5000.0
+Volkswagen,Passat,2014,215016,2.6,lpg,5000.0
+BMW,Seria 5,2022,33760,2.4,benzyna,111500.0
+Toyota,Corolla,2023,43206,2.2,diesel,78800.0
+Toyota,RAV4,2023,59094,2.7,lpg,65700.0
+BMW,Seria 5,2017,141390,2.9,benzyna,38100.0
+Volkswagen,Passat,2020,79284,1.3,diesel,48500.0
+BMW,Seria 3,2011,250710,2.6,lpg,5000.0
+Audi,A4,2020,71436,1.4,lpg,69300.0
+BMW,Seria 5,2024,28448,1.4,lpg,131300.0
+Ford,Mondeo,2018,131520,2.2,lpg,23200.0
+Volkswagen,Tiguan,2015,164098,2.3,lpg,5500.0
+Ford,Fiesta,2018,136848,1.2,benzyna,15900.0
+Toyota,RAV4,2021,75810,2.8,lpg,51400.0
+Ford,Fiesta,2012,114562,1.2,benzyna,5000.0
+Ford,Fiesta,2024,22670,2.7,lpg,76600.0
+Toyota,RAV4,2023,44346,1.4,diesel,67400.0
+Ford,Focus,2011,139695,1.4,lpg,5000.0
+BMW,X3,2010,271920,1.7,lpg,5000.0
+Ford,Focus,2022,60668,1.5,benzyna,47800.0
+Ford,Fiesta,2012,160230,1.9,diesel,5000.0
+Audi,A3,2018,133424,1.9,lpg,43000.0
+Volkswagen,Golf,2017,151947,1.3,diesel,13100.0
+Ford,Fiesta,2011,297105,2.9,benzyna,5000.0
+Ford,Focus,2022,41244,2.5,benzyna,59600.0
+Volkswagen,Passat,2012,166600,2.6,diesel,5000.0
+Audi,A4,2018,89832,1.7,benzyna,40900.0
+Volkswagen,Tiguan,2016,186250,2.3,diesel,14300.0
+Audi,A4,2015,128810,1.4,diesel,7500.0
+Ford,Focus,2014,98436,2.9,lpg,5000.0
+Ford,Focus,2019,95536,2.2,lpg,36900.0
+Volkswagen,Passat,2023,29340,2.7,lpg,74800.0
+Volkswagen,Passat,2016,162970,2.2,lpg,12600.0
+Audi,A3,2013,107731,1.5,diesel,5000.0
+Volkswagen,Passat,2011,188775,1.9,lpg,5000.0
+Toyota,Corolla,2022,37708,1.6,benzyna,52300.0
+Toyota,Corolla,2013,123552,1.2,diesel,5000.0
+Volkswagen,Tiguan,2016,180140,1.7,lpg,5000.0
+Audi,A4,2015,183920,2.1,benzyna,8900.0
+BMW,Seria 5,2015,179542,1.4,diesel,5000.0
+Audi,A4,2022,68528,2.9,benzyna,115100.0
+Audi,A3,2020,59352,1.9,benzyna,74400.0
+Volkswagen,Tiguan,2022,49036,2.5,lpg,66000.0
+Audi,A3,2021,52740,2.1,lpg,100800.0
+BMW,Seria 5,2017,78813,2.2,benzyna,47100.0
+Ford,Focus,2014,225648,1.3,benzyna,5000.0
+Toyota,Yaris,2019,82572,1.1,benzyna,32600.0
+Ford,Mondeo,2014,168588,2.5,lpg,5000.0
+Volkswagen,Tiguan,2022,48956,2.4,diesel,72300.0
+Volkswagen,Tiguan,2017,164862,1.7,benzyna,9200.0
+BMW,Seria 5,2020,80310,2.0,diesel,82900.0
+BMW,X3,2019,135590,1.1,benzyna,58000.0
+Toyota,Yaris,2011,265605,1.3,lpg,5000.0
+Audi,Q5,2012,233408,1.7,benzyna,5000.0
+Audi,A4,2012,200564,2.4,lpg,5000.0
+Volkswagen,Golf,2012,164878,2.6,lpg,5000.0
+Volkswagen,Tiguan,2020,65352,1.0,diesel,48700.0
+BMW,Seria 3,2016,88700,2.0,lpg,24800.0
+Volkswagen,Golf,2020,118596,1.5,diesel,39400.0
+Volkswagen,Tiguan,2016,150640,1.7,lpg,5000.0
+Volkswagen,Tiguan,2016,116360,1.6,lpg,8000.0
+BMW,X3,2013,150826,2.8,benzyna,5000.0
+Toyota,Corolla,2018,101408,1.6,lpg,23100.0
+Volkswagen,Tiguan,2014,115932,1.2,lpg,5000.0
+Ford,Mondeo,2018,112120,2.9,diesel,30700.0
+Toyota,RAV4,2018,89008,2.9,lpg,36400.0
+Ford,Fiesta,2022,58824,2.9,diesel,63600.0
+BMW,X3,2016,156980,1.4,lpg,15200.0
+Audi,Q5,2010,264208,2.7,lpg,5000.0
+Volkswagen,Passat,2024,36644,2.0,diesel,78900.0
+Audi,A4,2015,199199,2.8,lpg,7400.0
+Volkswagen,Golf,2024,39092,1.3,lpg,70800.0
+Volkswagen,Golf,2013,178542,2.8,benzyna,5000.0
+Ford,Fiesta,2021,46855,2.6,benzyna,57700.0
+Volkswagen,Passat,2012,266070,1.6,benzyna,5000.0
+BMW,Seria 5,2017,88443,1.0,diesel,35300.0
+BMW,Seria 5,2016,109790,1.9,lpg,21600.0
+Toyota,RAV4,2010,295296,1.1,diesel,5000.0
+BMW,Seria 3,2019,66143,2.9,benzyna,73800.0
+Toyota,Corolla,2020,112506,2.4,lpg,49400.0
+BMW,Seria 3,2012,259812,2.9,lpg,5000.0
+Audi,Q5,2024,29162,2.8,benzyna,127600.0
+BMW,X3,2015,91498,2.7,benzyna,20500.0
+Volkswagen,Golf,2017,73782,2.7,benzyna,31700.0
+Toyota,Corolla,2021,63990,2.4,benzyna,62500.0
+Volkswagen,Tiguan,2020,93288,1.1,diesel,42500.0
+BMW,Seria 5,2024,32518,1.3,lpg,119600.0
+Ford,Mondeo,2014,192720,2.9,benzyna,5000.0
+Volkswagen,Tiguan,2016,193830,2.8,lpg,10000.0
+Volkswagen,Passat,2011,220275,1.4,lpg,5000.0
+Volkswagen,Golf,2017,168282,2.5,diesel,21200.0
+Ford,Mondeo,2020,51444,1.7,benzyna,33800.0
+Ford,Focus,2023,51426,1.9,lpg,59500.0
+Volkswagen,Tiguan,2021,45975,2.2,diesel,66400.0
+Audi,Q5,2023,46950,1.6,lpg,99600.0
+Ford,Fiesta,2018,78432,2.0,benzyna,22600.0
+Ford,Fiesta,2019,132216,2.2,benzyna,33300.0
+Toyota,Yaris,2019,74158,2.9,benzyna,45000.0
+Audi,A4,2018,148160,1.2,benzyna,38300.0
+BMW,X3,2021,42610,2.3,benzyna,96700.0
+Toyota,Yaris,2016,86530,1.2,lpg,9000.0
+Volkswagen,Golf,2015,128744,1.5,diesel,5000.0
+Volkswagen,Golf,2015,119350,3.0,diesel,11900.0
+Audi,A4,2019,69489,2.1,benzyna,64400.0
+BMW,X3,2015,185240,1.2,benzyna,5000.0
+BMW,Seria 5,2021,50515,1.8,benzyna,97800.0
+Toyota,Corolla,2010,315776,1.3,benzyna,5000.0
+Toyota,Yaris,2016,85300,1.7,lpg,9300.0
+Ford,Fiesta,2021,46905,2.5,lpg,56800.0
+BMW,X3,2017,92367,2.1,diesel,44400.0
+BMW,Seria 5,2019,107877,2.1,benzyna,75200.0
+Audi,A3,2024,23046,2.5,diesel,133000.0
+Ford,Mondeo,2013,168129,1.5,lpg,5000.0
+Toyota,Yaris,2014,153768,1.9,benzyna,5000.0
+Audi,Q5,2012,234430,1.0,lpg,5000.0
+Ford,Fiesta,2018,151272,1.1,benzyna,13400.0
+BMW,Seria 3,2024,25628,2.9,diesel,131700.0
+Toyota,Corolla,2015,210661,1.2,lpg,5000.0
+Ford,Mondeo,2021,82105,2.2,lpg,53700.0
+Toyota,Yaris,2023,27249,1.3,lpg,71500.0
+Ford,Focus,2014,135732,1.2,diesel,5000.0
+Toyota,RAV4,2019,106834,2.0,lpg,26700.0
+Audi,A4,2013,216853,2.5,lpg,5000.0
+Audi,Q5,2024,19064,1.8,diesel,124000.0
+Audi,A4,2015,199221,1.2,diesel,5000.0
+Volkswagen,Tiguan,2020,114072,1.5,diesel,37300.0
+Ford,Focus,2010,268944,1.5,lpg,5000.0
+BMW,Seria 3,2023,45144,2.7,diesel,125700.0
+Toyota,RAV4,2016,96180,2.2,lpg,17500.0
+Ford,Mondeo,2020,108672,2.3,diesel,42800.0
+Toyota,Yaris,2017,173322,2.6,diesel,22000.0
+BMW,X3,2013,159874,2.1,lpg,5000.0
+BMW,Seria 3,2015,208351,2.5,lpg,7600.0
+Ford,Focus,2016,116300,1.8,lpg,5000.0
+Audi,A3,2010,281728,2.7,diesel,5000.0
+Volkswagen,Golf,2021,63285,1.2,lpg,47700.0
+Toyota,Corolla,2014,236916,1.1,benzyna,5000.0
+Ford,Focus,2014,232836,1.1,benzyna,5000.0
+Toyota,RAV4,2013,130897,2.3,benzyna,5000.0
+Toyota,Yaris,2019,128464,2.4,benzyna,35400.0
+BMW,X3,2015,94952,3.0,lpg,18600.0
+Ford,Focus,2013,251927,1.2,diesel,5000.0
+Audi,Q5,2017,73071,2.3,benzyna,41600.0
+Toyota,Yaris,2014,234576,2.6,diesel,5000.0
+Volkswagen,Passat,2022,46368,2.3,diesel,78200.0
+BMW,Seria 5,2014,182856,1.1,benzyna,5000.0
+Toyota,Yaris,2010,164736,1.1,benzyna,5000.0
+BMW,Seria 5,2015,119262,2.9,diesel,20100.0
+BMW,Seria 3,2023,45009,2.5,lpg,126600.0
+Volkswagen,Golf,2024,26696,1.7,benzyna,80800.0
+Audi,Q5,2011,209055,1.8,diesel,5000.0
+Audi,A4,2015,205029,2.6,benzyna,6800.0
+BMW,Seria 3,2017,89073,2.8,benzyna,50000.0
+Audi,A3,2016,128330,1.6,lpg,17100.0
+Volkswagen,Golf,2022,47864,1.4,lpg,54000.0
+BMW,X3,2016,113040,1.2,lpg,22000.0
+BMW,Seria 3,2011,152910,1.1,benzyna,5000.0
+Audi,A4,2014,162804,2.5,lpg,5000.0
+Volkswagen,Golf,2010,239952,2.5,benzyna,5000.0
+Audi,A4,2016,199310,2.0,benzyna,11000.0
+Toyota,Corolla,2015,184987,1.0,lpg,5000.0
+BMW,Seria 3,2021,77335,1.7,diesel,94900.0
+Audi,Q5,2019,137410,2.6,diesel,71500.0
+Audi,A4,2024,28382,2.2,lpg,129500.0
+BMW,X3,2019,59213,2.8,benzyna,67500.0
+Ford,Focus,2022,59004,2.7,lpg,59000.0
+Toyota,Yaris,2018,158312,1.3,lpg,17900.0
+BMW,Seria 3,2014,197100,1.1,lpg,5000.0
+Toyota,Yaris,2010,182192,1.4,lpg,5000.0
+Toyota,RAV4,2024,24346,1.4,benzyna,71500.0
+Ford,Focus,2015,211926,2.0,diesel,5000.0
+Ford,Fiesta,2011,232830,1.0,diesel,5000.0
+Volkswagen,Tiguan,2013,184301,2.2,benzyna,5000.0
+Volkswagen,Golf,2022,52988,1.3,diesel,56200.0
+Audi,Q5,2014,221184,2.7,lpg,5000.0
+Volkswagen,Passat,2013,194506,2.5,diesel,5000.0
+Audi,A4,2023,31218,2.9,benzyna,115600.0
+Ford,Fiesta,2016,186090,1.3,benzyna,5000.0
+BMW,X3,2014,122676,2.3,lpg,5000.0
+Volkswagen,Golf,2020,66312,2.3,lpg,56300.0
+BMW,Seria 3,2011,280725,2.9,diesel,5000.0
+Volkswagen,Passat,2013,230100,1.8,benzyna,5000.0
+Volkswagen,Passat,2024,32526,2.6,benzyna,92600.0
+Ford,Fiesta,2019,69328,1.4,lpg,26200.0
+BMW,Seria 3,2012,207872,2.2,benzyna,5000.0
+BMW,Seria 5,2011,239100,2.1,benzyna,5000.0
+Toyota,Corolla,2019,68530,2.0,lpg,34900.0
+BMW,Seria 3,2019,65891,1.8,diesel,67200.0
+BMW,X3,2022,79064,2.3,lpg,114200.0
+Ford,Focus,2022,73464,2.1,diesel,57400.0
+Ford,Focus,2022,66200,2.9,diesel,63200.0
+Toyota,RAV4,2013,246935,1.7,diesel,5000.0
+Volkswagen,Tiguan,2010,286608,2.5,lpg,5000.0
+Toyota,RAV4,2013,241436,3.0,benzyna,5000.0
+Audi,A3,2012,261198,1.6,diesel,5000.0
+Ford,Mondeo,2018,149648,2.7,lpg,21800.0
+Ford,Focus,2013,156806,1.2,lpg,5000.0
+Ford,Mondeo,2011,164100,1.7,benzyna,5000.0
+Ford,Mondeo,2013,253097,1.6,lpg,5000.0
+Ford,Focus,2017,144441,2.5,lpg,16900.0
+Ford,Fiesta,2023,35850,2.7,lpg,71500.0
+BMW,X3,2018,124216,1.2,benzyna,44100.0
+BMW,X3,2014,119724,1.4,lpg,5000.0
+Ford,Fiesta,2012,249018,1.9,diesel,5000.0
+BMW,X3,2014,101496,1.6,benzyna,5000.0
+Audi,A4,2015,215787,2.2,benzyna,6600.0
+Audi,Q5,2011,221385,1.6,lpg,5000.0
+Ford,Fiesta,2010,259040,1.1,lpg,5000.0
+Ford,Fiesta,2022,76476,1.8,benzyna,45200.0
+BMW,X3,2017,121176,2.9,lpg,38800.0
+BMW,X3,2020,94908,2.2,diesel,86900.0
+BMW,X3,2024,32570,2.9,diesel,146400.0
+Ford,Focus,2019,95284,1.6,benzyna,24800.0
+Toyota,Yaris,2015,171281,1.8,benzyna,5000.0
+BMW,Seria 5,2024,17270,2.8,diesel,158400.0
+Toyota,Corolla,2020,68868,2.1,lpg,54300.0
+Toyota,RAV4,2016,196440,1.3,benzyna,5000.0
+Ford,Focus,2021,74850,2.7,benzyna,47100.0
+BMW,Seria 3,2020,57432,2.4,lpg,93800.0
+Volkswagen,Passat,2019,73283,2.9,diesel,42800.0
+Volkswagen,Golf,2022,49700,2.1,diesel,78100.0
+Ford,Focus,2017,121095,2.8,lpg,18500.0
+Ford,Mondeo,2012,235508,2.0,lpg,5000.0
+Audi,A4,2022,43512,1.4,benzyna,89200.0
+Ford,Fiesta,2012,249494,2.3,lpg,5000.0
+Volkswagen,Passat,2015,122925,1.5,benzyna,5000.0
+BMW,X3,2017,159993,1.7,benzyna,27700.0
+Ford,Fiesta,2022,48732,1.3,lpg,46800.0
+BMW,Seria 5,2013,132704,1.2,diesel,5000.0
+Toyota,Yaris,2022,66588,2.1,lpg,62200.0
+Toyota,Yaris,2022,70864,1.4,benzyna,58700.0
+BMW,X3,2010,307024,1.9,lpg,5000.0
+Toyota,Corolla,2014,176532,2.7,benzyna,5000.0
+Audi,A3,2017,93321,2.1,lpg,45800.0
+BMW,X3,2019,82880,1.6,diesel,66300.0
+BMW,X3,2017,109539,1.8,lpg,31500.0
+BMW,X3,2015,158400,2.7,lpg,14400.0
+Toyota,Yaris,2012,130452,1.7,benzyna,5000.0
+Audi,Q5,2013,187174,1.2,diesel,5000.0
+Volkswagen,Golf,2016,181980,1.3,benzyna,5000.0
+Volkswagen,Tiguan,2011,276870,2.9,benzyna,5000.0
+BMW,Seria 5,2015,215259,1.8,diesel,5000.0
+Toyota,RAV4,2016,146120,2.3,benzyna,12300.0
+Ford,Focus,2015,182292,1.4,benzyna,5000.0
+Volkswagen,Tiguan,2012,235396,2.0,lpg,5000.0
+Volkswagen,Passat,2011,202200,3.0,lpg,5000.0
+Ford,Focus,2017,128556,2.4,lpg,17800.0
+BMW,Seria 3,2012,229726,2.4,benzyna,5000.0
+Volkswagen,Passat,2022,67284,3.0,benzyna,70400.0
+Ford,Mondeo,2016,146980,2.3,benzyna,12000.0
+BMW,Seria 3,2022,43848,1.7,diesel,107600.0
+Toyota,RAV4,2017,97686,1.7,lpg,15200.0
+Audi,A3,2021,82120,2.4,lpg,97900.0
+Audi,Q5,2010,139824,2.9,benzyna,5000.0
+Audi,Q5,2022,43248,2.8,lpg,115600.0
+Volkswagen,Tiguan,2019,85981,2.1,benzyna,40400.0
+Ford,Focus,2020,61530,2.4,lpg,47200.0
+Audi,A4,2014,220848,2.2,diesel,5000.0
+BMW,Seria 5,2022,66108,1.4,diesel,107000.0
+Ford,Mondeo,2019,122129,2.6,diesel,33600.0
+Toyota,RAV4,2010,245792,1.4,diesel,5000.0
+Volkswagen,Tiguan,2012,128576,1.9,diesel,5000.0
+BMW,Seria 5,2015,109890,2.4,lpg,16600.0
+Volkswagen,Passat,2016,133800,2.5,benzyna,16300.0
+Volkswagen,Passat,2021,87630,1.6,benzyna,46300.0
+Audi,A3,2017,114381,2.7,benzyna,43000.0
+Ford,Focus,2010,214624,1.8,lpg,5000.0
+Toyota,RAV4,2024,30454,2.5,benzyna,80400.0
+Volkswagen,Passat,2019,80136,1.6,lpg,35000.0
+Toyota,Yaris,2022,67052,2.9,diesel,67300.0
+Toyota,Yaris,2011,123195,1.7,lpg,5000.0
+Ford,Mondeo,2020,75816,2.4,diesel,49600.0
+BMW,X3,2018,150080,2.4,benzyna,57700.0
+Ford,Mondeo,2023,59373,1.4,lpg,59600.0
+Volkswagen,Passat,2020,102780,2.5,lpg,47300.0
+Toyota,Corolla,2022,47700,2.2,lpg,60800.0
+BMW,X3,2018,101568,1.8,lpg,45300.0
+Toyota,Corolla,2014,104016,1.8,lpg,5000.0
